@@ -10,10 +10,10 @@
 # Same pattern as The Seventh Seat's deploy/droplet_install.sh.
 set -euo pipefail
 
-TAG="site-2026-11-09-r7"
+TAG="site-2026-11-28-r8"
 ZIP_URL="https://github.com/RavenSeldon/quiet-signal/releases/download/$TAG/quiet-signal-$TAG.zip"
-ZIP_SHA="210963d97fd0ac38e7821d4c64b8c82334b3a7b51364b29748d96e8fe7c0eec9"
-RELEASE_SHA="5b97e23cf5564d849468b7ba83f2e7ce1f1dd18ae630ec14f7a54cb92b978de3"
+ZIP_SHA="398543e25256bf1c51441720c050822c7be6b43ce75afd312b308e748439bdb5"
+RELEASE_SHA="2fd99af28e6f64630a90a79fbddb1e76b5b8a425aac9b19be5de5129719192ad"
 BASE="${QUIET_SIGNAL_BASE:-/srv/quiet-signal}"
 SITE="${QUIET_SIGNAL_SITE:-https://benamuwo.me}"
 say() { printf '\n== %s\n' "$*"; }
@@ -67,7 +67,7 @@ echo "live release: $STAMP${PREVIOUS:+ (previous: $PREVIOUS)}"
 
 say "3/3 Checking the live site"
 fail=0
-for path in /quiet-signal/ /quiet-signal/research.html /quiet-signal/last-reversible-moment/ /quiet-signal/data.js /quiet-signal/assets/piko/spritesheet.webp / /seventh-seat/ /first-notice/ /schrodingers_civ/; do
+for path in /quiet-signal/ /quiet-signal/research.html /quiet-signal/last-reversible-moment/ /quiet-signal/price-of-thinking/ /quiet-signal/unreliable-witness/ /quiet-signal/wrong-map/ /quiet-signal/atlas/ /quiet-signal/data.js /quiet-signal/assets/piko/spritesheet.webp / /seventh-seat/ /first-notice/ /schrodingers_civ/; do
   code="$(curl -s -o /dev/null -w '%{http_code}' "$SITE$path")"; echo "  $code  $path"; [[ "$code" == 200 ]] || fail=1
 done
 live="$(curl -fsS "$SITE/quiet-signal/RELEASE.json?$(date +%s)" | sha256sum | cut -d' ' -f1)"

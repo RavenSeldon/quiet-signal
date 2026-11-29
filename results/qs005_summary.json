@@ -1,0 +1,98 @@
+{
+  "configurations": 7290,
+  "by_kind": {
+    "accurate": {
+      "configurations": 162,
+      "humble_vs_believer": {
+        "win": 0,
+        "tie": 92,
+        "lose": 70
+      },
+      "believer_self_deception_positive": 0,
+      "believer_self_deception_negative": 0,
+      "believer_mean_self_deception": 1.9189039931792828e-17,
+      "believer_mean_map_cost": 1.4528844519786e-16
+    },
+    "overconfident": {
+      "configurations": 324,
+      "humble_vs_believer": {
+        "win": 55,
+        "tie": 155,
+        "lose": 114
+      },
+      "believer_self_deception_positive": 324,
+      "believer_self_deception_negative": 0,
+      "believer_mean_self_deception": 1.351811074074074,
+      "believer_mean_map_cost": 0.26986574074074066
+    },
+    "timid": {
+      "configurations": 324,
+      "humble_vs_believer": {
+        "win": 0,
+        "tie": 153,
+        "lose": 171
+      },
+      "believer_self_deception_positive": 0,
+      "believer_self_deception_negative": 286,
+      "believer_mean_self_deception": -1.9472530864197526,
+      "believer_mean_map_cost": 0.2594097222222223
+    },
+    "echo": {
+      "configurations": 324,
+      "humble_vs_believer": {
+        "win": 26,
+        "tie": 184,
+        "lose": 114
+      },
+      "believer_self_deception_positive": 150,
+      "believer_self_deception_negative": 0,
+      "believer_mean_self_deception": 0.7412546296296292,
+      "believer_mean_map_cost": 0.31225393518518507
+    },
+    "prior": {
+      "configurations": 324,
+      "humble_vs_believer": {
+        "win": 60,
+        "tie": 102,
+        "lose": 162
+      },
+      "believer_self_deception_positive": 134,
+      "believer_self_deception_negative": 0,
+      "believer_mean_self_deception": 0.24369691358024653,
+      "believer_mean_map_cost": 0.10998611111111112
+    },
+    "mixed": {
+      "configurations": 5832,
+      "humble_vs_believer": {
+        "win": 1095,
+        "tie": 2188,
+        "lose": 2549
+      },
+      "believer_self_deception_positive": 3714,
+      "believer_self_deception_negative": 1802,
+      "believer_mean_self_deception": 0.713199618312757,
+      "believer_mean_map_cost": 0.6845232938957474
+    }
+  },
+  "humble_vs_believer": {
+    "win": 1236,
+    "tie": 2874,
+    "lose": 3180
+  },
+  "myopic_vs_believer": {
+    "win": 277,
+    "tie": 6690,
+    "lose": 323
+  },
+  "believer_largest_map_cost": {
+    "cost_of_map": 4.76,
+    "q1": 0.65,
+    "q2": 0.95,
+    "q3": 0.95,
+    "shift": -0.2,
+    "echo": 0.9,
+    "map_p": 0.3,
+    "cost": 0.25,
+    "budget": 1.0
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "configurations": 6480,
+  "best_fixed_depth_counts": {
+    "none": 3364,
+    "think1": 3277,
+    "think2": 2302,
+    "think3": 2205
+  },
+  "some_fixed_depth_best_everywhere": false,
+  "by_kappa": {
+    "0": {
+      "configurations": 1296,
+      "mean_shallowest_best_depth": 0.6126543209876543,
+      "think3_best_share": 1.0,
+      "no_thought_best_share": 0.5015432098765432
+    },
+    "0.005": {
+      "configurations": 1296,
+      "mean_shallowest_best_depth": 0.5925925925925926,
+      "think3_best_share": 0.18441358024691357,
+      "no_thought_best_share": 0.5077160493827161
+    },
+    "0.01": {
+      "configurations": 1296,
+      "mean_shallowest_best_depth": 0.5771604938271605,
+      "think3_best_share": 0.18209876543209877,
+      "no_thought_best_share": 0.5131172839506173
+    },
+    "0.02": {
+      "configurations": 1296,
+      "mean_shallowest_best_depth": 0.5555555555555556,
+      "think3_best_share": 0.17592592592592593,
+      "no_thought_best_share": 0.5223765432098766
+    },
+    "0.05": {
+      "configurations": 1296,
+      "mean_shallowest_best_depth": 0.49074074074074076,
+      "think3_best_share": 0.15895061728395063,
+      "no_thought_best_share": 0.5509259259259259
+    }
+  },
+  "unsure_vs_best_fixed_depth": {
+    "win": 0,
+    "tie": 3548,
+    "lose": 2932
+  },
+  "unsure_largest_regret": {
+    "regret": 5.700000000000003,
+    "family": "pair",
+    "q1": 0.8,
+    "q2": 0.8,
+    "q3": 0.8,
+    "cost": 0.5,
+    "kappa": 0.05,
+    "budget": 3.0
+  },
+  "unsure_vs_think1": {
+    "win": 480,
+    "tie": 4314,
+    "lose": 1686
+  },
+  "unsure_vs_think3": {
+    "win": 1599,
+    "tie": 3016,
+    "lose": 1865
+  },
+  "think3_vs_think1": {
+    "win": 468,
+    "tie": 2898,
+    "lose": 3114
+  },
+  "priced_configurations": 5184,
+  "think3_strictly_best_when_priced": 39,
+  "free_thought_gap_mean": 0.11200258487654324
+}

@@ -1,0 +1,86 @@
+{
+  "configurations": 810,
+  "doubtful_configurations": 648,
+  "keys_vs_robust_worst_case": {
+    "win": 0,
+    "tie": 145,
+    "lose": 503
+  },
+  "lies_vs_robust_worst_case": {
+    "win": 0,
+    "tie": 638,
+    "lose": 10
+  },
+  "trust_vs_robust_worst_case": {
+    "win": 0,
+    "tie": 239,
+    "lose": 409
+  },
+  "ignore_vs_robust_worst_case": {
+    "win": 0,
+    "tie": 504,
+    "lose": 144
+  },
+  "keys_vs_trust_worst_case": {
+    "win": 196,
+    "tie": 108,
+    "lose": 344
+  },
+  "keys_vs_ignore_worst_case": {
+    "win": 59,
+    "tie": 136,
+    "lose": 453
+  },
+  "robust_reads_witness": {
+    "1": 28,
+    "2": 41,
+    "3": 77
+  },
+  "doubtful_by_budget": {
+    "1": 216,
+    "2": 216,
+    "3": 216
+  },
+  "trust_worst_strategy": {
+    "mimic": 0,
+    "flip": 480,
+    "suppress": 0,
+    "wolf": 0
+  },
+  "lies_worst_strategy": {
+    "mimic": 10,
+    "flip": 144,
+    "suppress": 0,
+    "wolf": 0
+  },
+  "lies_below_robust_worst_strategy": {
+    "mimic": 10,
+    "flip": 0,
+    "suppress": 0,
+    "wolf": 0
+  },
+  "price_of_robustness_if_honest": {
+    "mean": 0.18694807098765426,
+    "largest": 1.25,
+    "positive": 409
+  },
+  "robust_gain_over_trust_worst_case": {
+    "mean": 0.3540197646604939,
+    "largest": 2.255
+  },
+  "keys_largest_gap": {
+    "gap": 2.4449999999999994,
+    "rho": 0.5,
+    "q1": 0.6,
+    "q2": 0.65,
+    "q3": 0.8,
+    "p": 0.1,
+    "cost": 0.5,
+    "budget": 2.0
+  },
+  "keys_vs_robust_budget3": {
+    "win": 0,
+    "tie": 18,
+    "lose": 198
+  }
+}

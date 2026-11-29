@@ -82,3 +82,22 @@ link previews only; both byte-identity baselines still hold (`PRESENTATION_V04.m
 | Independent reproduction | READY; not performed | Commands in `QS002_RESEARCH_NOTE.md` |
 
 Status remains WORKING, not CANON, by the proposal's own terms.
+
+## QS—003 to QS—005 addendum (WORKING · 28 November 2026)
+
+| Gate | QS—003 Price of Thinking | QS—004 Unreliable Witness | QS—005 Wrong Map |
+| --- | --- | --- | --- |
+| Finite environment fully specified, before any run | PASS · `QS003_SPECIFICATION.md`; 64 atoms | PASS · `QS004_SPECIFICATION.md`; 32 atoms × 4 faces | PASS · `QS005_SPECIFICATION.md`; echo included |
+| Hand fixtures | PASS · T1–T5 | PASS · W1–W5 | PASS · M1–M5 |
+| Independent rational oracle | PASS · optimum and node counts, fractions | PASS · maximin over every deterministic tree, fractions | PASS · true optimum and per-atom re-scoring, fractions |
+| Second evaluation route | PASS · recursion over beliefs equals atom accounting | PASS · per-face accounting re-scored in fractions | PASS · true atoms sum to one; reference bounds every peer |
+| Unconstrained reference, not a peer | Free thought | Truth now | Knows the true map |
+| Browser equals Python | PASS · 1,920 rows | PASS · 420 rows | PASS · 2,400 rows |
+| Numbers on the page from executable results | PASS · `tests/test_rooms_record.py` | PASS | PASS |
+| Negative findings documented | Think when unsure never beats the best fixed depth | Two keys never beats Robust; Robust rarely reads the witness | A fixed humility loses more often than it helps |
+| Counterexamples labelled as found after the run | — | World 05, the honest witness doubted | World 05, the confident chorus |
+| Earlier rooms intact | PASS · QS—001 byte-identity baselines and QS—002 checks still pass | | |
+| Page checks | PASS · `scripts/check_rooms.cjs`, local and under the release CSP | | |
+| Independent reproduction | READY; not performed | | |
+
+Status remains WORKING, not CANON.

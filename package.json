@@ -1,11 +1,13 @@
 {
   "name": "the-quiet-signal",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "private": true,
   "description": "A finite, local-first experiment in monitoring value.",
   "scripts": {
     "test:export": "node scripts/check_export.cjs",
-    "test:browser": "node scripts/check_browser.cjs"
+    "test:browser": "node scripts/check_browser.cjs",
+    "test:rooms-export": "node scripts/check_rooms_export.cjs",
+    "test:rooms": "node scripts/check_rooms.cjs"
   },
   "devDependencies": {
     "playwright": "1.63.0"

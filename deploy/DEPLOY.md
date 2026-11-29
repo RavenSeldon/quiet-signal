@@ -1,6 +1,6 @@
 # Deploying The Quiet Signal → https://benamuwo.me/quiet-signal/
 
-**Status:** On 9 November 2026, `site-2026-11-09` through `-r6` were published. **`site-2026-11-09-r7`** (QS—002, The Last Reversible Moment, WORKING, plus its doorway on QS—001) is built and verified but not yet published. It needs no blog change: the blueprint already serves `/quiet-signal/last-reversible-moment/`.
+**Status:** `site-2026-11-09` through `-r7` were published (QS—002 was live at the public URL on 28 November 2026). **`site-2026-11-28-r8`** (QS—003 The Price of Thinking, QS—004 The Unreliable Witness, QS—005 The Wrong Map, all WORKING, plus the atlas and their doorways on QS—001 and QS—002) is built and verified but not yet published. It needs no blog change: the blueprint already serves every path under `/quiet-signal/`.
 
 ## Updating to a New Release (Blog Already Done)
 
@@ -8,13 +8,15 @@ The blog blueprint is already on the droplet, so an update only touches the stat
 
 ```sh
 cd ~/Root/quiet-signal
-git add -A && git commit -m "QS-002: The Last Reversible Moment (WORKING)"
+git add -A && git commit -m "QS-003 to QS-005: three more rooms and the atlas (WORKING)"
 git push
-python3 scripts/build_release.py        # must print zip sha256: 210963d97fd0ac38e7821d4c64b8c82334b3a7b51364b29748d96e8fe7c0eec9
-gh release create site-2026-11-09-r7 dist/quiet-signal-site-2026-11-09-r7.zip \
-  --title "The Quiet Signal · site 2026-11-09 r7 (QS-002)" \
-  --notes "QS-002 The Last Reversible Moment (WORKING), with its doorway on QS-001. QS-001 unchanged. Verified by deploy/droplet_install.sh against RELEASE.json."
+python3 scripts/build_release.py        # must print zip sha256: 398543e25256bf1c51441720c050822c7be6b43ce75afd312b308e748439bdb5
+gh release create site-2026-11-28-r8 dist/quiet-signal-site-2026-11-28-r8.zip \
+  --title "The Quiet Signal · site 2026-11-28 r8 (QS-003 to QS-005, atlas)" \
+  --notes "QS-003 The Price of Thinking, QS-004 The Unreliable Witness, QS-005 The Wrong Map (WORKING), and the atlas. QS-001 and QS-002 experiments unchanged. Verified by deploy/droplet_install.sh against RELEASE.json."
 ```
+
+If the printed SHA differs, something in `web/`, `quiet_signal/` or the room CSVs differs from the verified tree; do not publish until it matches (`git status` first).
 
 Then, in the DigitalOcean console:
 

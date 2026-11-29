@@ -1,0 +1,33 @@
+{
+  "base": "file:///home/claude/quiet-signal/web",
+  "engine": "Chromium",
+  "rooms": {
+    "price-of-thinking": {
+      "table_cells_compared": 96,
+      "episodes_run": 80
+    },
+    "unreliable-witness": {
+      "table_cells_compared": 140,
+      "episodes_run": 120
+    },
+    "wrong-map": {
+      "table_cells_compared": 120,
+      "episodes_run": 100
+    }
+  },
+  "atlas": {
+    "links_checked": 5
+  },
+  "checks": [
+    "displayed tables equal Python for every world x budget x peer (+ reference)",
+    "every world/budget/policy episode runs",
+    "no more readings shown than the budget",
+    "keyboard timeline re-enactment",
+    "paused companion",
+    "theme toggle",
+    "320/390/768/1440 no overflow",
+    "no page errors",
+    "same-origin requests only",
+    "atlas links resolve"
+  ]
+}

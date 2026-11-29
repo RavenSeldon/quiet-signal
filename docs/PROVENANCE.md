@@ -116,3 +116,15 @@ Ben Amuwo supplied the proposal (`QS002_PROPOSAL.md`, preserved verbatim, includ
 - the checks.
 
 The searched counterexample (world 05) was added after the run and is labelled as such. No commit, push, release or server change was made by Claude.
+
+## QS—003 to QS—005 and the atlas
+
+On 28 November 2026, Ben Amuwo asked how The Quiet Signal could be extended additively; Claude (Anthropic, Opus 5.5) proposed three rooms and an atlas, and Ben commissioned them (`QS003_005_PROPOSAL.md`, Ben's words verbatim). Claude wrote:
+- the three specifications, with their fixtures and hypotheses, before any run;
+- `quiet_signal/thought.py`, `witness.py`, `wrongmap.py` and `benchmark_rooms.py`;
+- the tests, including three rational oracles and the page-record test;
+- the browser models, the shared room layer (`web/rooms/`), the three pages and the atlas;
+- the doorway and atlas links added to the QS—001 and QS—002 pages, and a small rule in `web/seal.css`;
+- the checks and these notes.
+
+The searched worlds (QS—004 world 05, QS—005 world 05) were added after the run and are labelled as such. Every hypothesis is reported with its verdict, including the ones that failed. The Hatchery companions are reused unchanged. No commit, push, release or server change was made by Claude.

@@ -23,6 +23,26 @@ A second room, proposed by Ben on 9 November 2026: **what can still be changed?*
 
 QS—001 is unchanged.
 
+## QS—003 to QS—005 · Three more rooms, and the atlas (WORKING)
+
+Proposed by Claude in conversation with Ben on 28 November 2026 and commissioned by Ben (`docs/QS003_005_PROPOSAL.md`). Each room adds one more way a true signal can fail to matter, with the same honesty layer: specification and hand-derived fixtures written before any run, exact enumeration, an unconstrained reference, an independent rational oracle, a browser model checked against Python on every base row, and stated limits.
+
+| Room | Question | Page | Specification · findings |
+|---|---|---|---|
+| QS—003 · The Price of Thinking | What is a thought worth, when thinking costs what listening costs? | `web/price-of-thinking/` | `docs/QS003_SPECIFICATION.md` · `docs/QS003_RESEARCH_NOTE.md` |
+| QS—004 · The Unreliable Witness | Whom can you believe, when the best monitor may be turned? | `web/unreliable-witness/` | `docs/QS004_SPECIFICATION.md` · `docs/QS004_RESEARCH_NOTE.md` |
+| QS—005 · The Wrong Map | What does a policy lose, and believe, on the wrong model? | `web/wrong-map/` | `docs/QS005_SPECIFICATION.md` · `docs/QS005_RESEARCH_NOTE.md` |
+| The atlas | How does a true signal fail to matter? | `web/atlas/` | Places every world of QS—001 to QS—005 on seven conditions, and names what is missing |
+
+Engines: `quiet_signal/thought.py`, `witness.py`, `wrongmap.py` (none imports another room). Shared page layer: `web/rooms/room.js`, `web/rooms/rooms.css`. QS—001 and QS—002 engines, data and results are unchanged; their pages gained links to the atlas and the new rooms.
+
+```sh
+python3 -m unittest discover -s tests -v          # all rooms: fixtures, oracles, page quotes (66 tests)
+python3 -m quiet_signal.benchmark_rooms           # results/qs003..qs005_* (about one minute)
+node scripts/check_rooms_export.cjs               # browser models equal Python on every base row
+node scripts/check_rooms.cjs                      # page checks (Playwright), results/rooms_browser_checks.json
+```
+
 ## Companions and appearance
 
 Choose **Companion** beside the observatory, or open **Your companions** for the

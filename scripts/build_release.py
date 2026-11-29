@@ -24,7 +24,7 @@ ROOT = Path(__file__).resolve().parents[1]
 WEB = ROOT / "web"
 DIST = ROOT / "dist"
 OUT = DIST / "quiet-signal"
-TAG = "site-2026-11-09-r7"
+TAG = "site-2026-11-28-r8"
 ZIP = DIST / f"quiet-signal-{TAG}.zip"
 
 # Loaded by no current page; retained in web/ as release history only
@@ -61,7 +61,8 @@ def sha(data):
 def source_identity():
     """Hash of every scientific and presentation input, so RELEASE.json names its source."""
     parts = []
-    for base in ("quiet_signal", "web", "results/benchmark.csv", "results/sensitivity.csv"):
+    for base in ("quiet_signal", "web", "results/benchmark.csv", "results/sensitivity.csv",
+                 "results/qs003_benchmark.csv", "results/qs004_benchmark.csv", "results/qs005_benchmark.csv"):
         p = ROOT / base
         files = [p] if p.is_file() else sorted(x for x in p.rglob("*") if x.is_file() and "__pycache__" not in x.parts and x.name != ".DS_Store")
         parts += [f"{f.relative_to(ROOT)}:{sha(f.read_bytes())}" for f in files]
@@ -111,7 +112,8 @@ def main():
     release = {
         "project": "The Quiet Signal",
         "release": TAG,
-        "presentation": "0.7", "qs002": "0.1 WORKING",
+        "presentation": "0.8", "qs002": "0.1 WORKING",
+        "qs003": "0.1 WORKING", "qs004": "0.1 WORKING", "qs005": "0.1 WORKING", "atlas": "0.1",
         "scientific_model": "0.1",
         "route": "/quiet-signal/",
         "source_identity": source_identity(),
@@ -124,7 +126,7 @@ def main():
 
     with zipfile.ZipFile(ZIP, "w", compression=zipfile.ZIP_STORED) as z:
         for p in sorted(x for x in OUT.rglob("*") if x.is_file()):
-            info = zipfile.ZipInfo("quiet-signal/" + str(p.relative_to(OUT)), date_time=(2026, 11, 9, 0, 0, 0))
+            info = zipfile.ZipInfo("quiet-signal/" + str(p.relative_to(OUT)), date_time=(2026, 11, 28, 0, 0, 0))
             info.external_attr = 0o644 << 16
             info.compress_type = zipfile.ZIP_STORED
             z.writestr(info, p.read_bytes())
